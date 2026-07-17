@@ -52,15 +52,13 @@ function togglePassword(id, iconElement) {
     }
 
 }
-
 loginForm.addEventListener("submit", function (e) {
 
     e.preventDefault();
 
-    alert("Login feature will be implemented in the next phase.");
+    window.location.href = "index.html";
 
 });
-
 
 registerForm.addEventListener("submit", function (e) {
 
@@ -76,8 +74,10 @@ registerForm.addEventListener("submit", function (e) {
 
     }
 
-    alert("Registration feature will be implemented in the next phase.");
+    window.location.href = "index.html";
 
 });
+
+
 
 console.log("EduNova Authentication Page Loaded Successfully.");
