@@ -1,8 +1,3 @@
-// ==========================================
-// EduNova LMS - JavaScript
-// ==========================================
-
-// Mobile Menu
 const menuIcon = document.getElementById("menuIcon");
 const navLinks = document.getElementById("navLinks");
 
@@ -16,10 +11,6 @@ document.querySelectorAll(".nav-links a").forEach(link => {
         navLinks.classList.remove("active");
     });
 });
-
-// ==========================================
-// Scroll To Top Button
-// ==========================================
 
 const topBtn = document.getElementById("topBtn");
 
@@ -42,10 +33,6 @@ topBtn.addEventListener("click", () => {
 
 });
 
-// ==========================================
-// Navbar Background on Scroll
-// ==========================================
-
 const header = document.querySelector("header");
 
 window.addEventListener("scroll", () => {
@@ -62,10 +49,6 @@ window.addEventListener("scroll", () => {
     }
 
 });
-
-// ==========================================
-// Fade Animation on Scroll
-// ==========================================
 
 const observer = new IntersectionObserver((entries) => {
 
@@ -84,10 +67,6 @@ const observer = new IntersectionObserver((entries) => {
 document.querySelectorAll(".feature-card, .course-card, .stat-card").forEach(card => {
     observer.observe(card);
 });
-
-// ==========================================
-// Simple Counter Animation
-// ==========================================
 
 const counters = document.querySelectorAll(".stat-card h2");
 
@@ -139,10 +118,6 @@ window.addEventListener("scroll", () => {
 
 });
 
-// ==========================================
-// Hero Button Effect
-// ==========================================
-
 const primaryBtn = document.querySelector(".btn-primary");
 
 primaryBtn.addEventListener("mouseenter", () => {
@@ -156,10 +131,6 @@ primaryBtn.addEventListener("mouseleave", () => {
     primaryBtn.style.transform = "translateY(0)";
 
 });
-
-// ==========================================
-// Welcome Message
-// ==========================================
 
 window.addEventListener("load", () => {
 
